@@ -1,0 +1,18 @@
+# 凭证与会话敏感文件，绝不入库
+config.json
+qr_session.json
+qr_capture.json
+new_cred.json
+
+# 扫码登录的会话产物（capture_poll.py 运行时生成）
+qr_login.png
+qr_login.svg
+
+# Python 运行产物
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 下载任务进度与测试产物
+.下载任务/
+test_dl/

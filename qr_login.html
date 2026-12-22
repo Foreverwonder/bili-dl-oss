@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>B站扫码登录</title>
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         font-family: system-ui, "Microsoft YaHei", sans-serif; background:#f5f6fa; }
+  .card { background:#fff; border-radius:16px; padding:32px 40px; text-align:center;
+          box-shadow:0 2px 12px rgba(0,0,0,.08); }
+  .qr-box { position:relative; display:inline-block; }
+  img { width:280px; height:280px; display:block; }
+  .status { margin-top:18px; font-size:14px; color:#555; }
+  .hint { margin-top:6px; font-size:12px; color:#999; }
+  .ok { color:#0a0; font-weight:bold; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h2 style="margin:0 0 16px;font-size:18px;">用B站App扫码登录</h2>
+  <div class="qr-box"><img id="qr" src="qr_login.png" alt="二维码"></div>
+  <div class="status" id="status">二维码每 15 秒自动刷新，扫当前显示的即可</div>
+  <div class="hint">扫码后在手机上点「确认登录」，其余交给 AI</div>
+</div>
+<script>
+const img = document.getElementById('qr');
+const status = document.getElementById('status');
+let lastOk = true;
+function refresh() {
+  const url = 'qr_login.png?t=' + Date.now();
+  const probe = new Image();
+  probe.onload = () => {
+    if (!lastOk) status.textContent = '二维码已恢复';
+    lastOk = true;
+    if (img.src.split('?')[0].endsWith('qr_login.png')) img.src = url;
+  };
+  probe.onerror = () => { lastOk = false; status.textContent = '图片加载失败：请确认预览面板工作目录正确'; };
+  probe.src = url;
+}
+setInterval(refresh, 15000);
+</script>
+</body>
+</html>
