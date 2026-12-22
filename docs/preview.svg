@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect x="0.5" y="0.5" width="1199" height="429" rx="18" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <rect x="28" y="28" width="760" height="374" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <rect x="28" y="28" width="760" height="40" rx="14" fill="#1e293b"/>
+  <rect x="28" y="54" width="760" height="14" fill="#1e293b"/>
+  <circle cx="52" cy="48" r="6" fill="#ef4444"/><circle cx="72" cy="48" r="6" fill="#f59e0b"/><circle cx="92" cy="48" r="6" fill="#22c55e"/>
+  <text x="408" y="53" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="12.5" fill="#94a3b8" text-anchor="middle">bili-dl --json &amp; pytest offline suite</text>
+  <text x="54" y="104" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#38bdf8">$ bili-dl subtitle-only BV1xx411c7mD --json</text>
+  <text x="54" y="133" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#cbd5e1">{"status":"ok","lang":"ai-zh","srt":"out/title.ai-zh.srt",</text>
+  <text x="54" y="162" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#cbd5e1"> "transcript":"out/title_文稿.txt","elapsed_s":1.2}</text>
+  <text x="54" y="191" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"></text>
+  <text x="54" y="220" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#38bdf8">$ bili-dl download BV1xx411c7mD --audio-only --json</text>
+  <text x="54" y="249" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#cbd5e1">{"status":"ok","final_path":"out/title.m4a"}</text>
+  <text x="54" y="278" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"></text>
+  <text x="54" y="307" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#38bdf8">$ python -m pytest tests/ -q</text>
+  <text x="54" y="336" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#34d399">................................................ [ 74%]</text>
+  <text x="54" y="365" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#34d399">................................................ [100%]</text>
+  <text x="54" y="394" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#34d399">194 passed in 0.70s  (100% offline MockTransport)</text>
+  <g transform="translate(812,28)">
+    <rect width="360" height="374" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+   <text x="26" y="42" font-size="16" font-weight="800" fill="#f1f5f9">净室 Python 工程能力</text>
+   <rect x="26" y="64" width="308" height="62" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+   <text x="42" y="90" font-size="14" font-weight="700" fill="#7dd3fc">HTTP/2 + 16 路 Range 并发</text>
+   <text x="42" y="112" font-size="12" fill="#94a3b8">206 校验 · 限速 · 断点续传 · WBI 签名</text>
+   <rect x="26" y="140" width="308" height="62" rx="10" fill="#0f172a" stroke="#818cf8"/>
+   <text x="42" y="166" font-size="14" font-weight="700" fill="#c7d2fe">无依赖手写 Protobuf 解码</text>
+   <text x="42" y="188" font-size="12" fill="#94a3b8">弹幕 xml / ass / json · 章节与跳过段嵌入</text>
+   <rect x="26" y="216" width="308" height="62" rx="10" fill="#0f172a" stroke="#34d399"/>
+   <text x="42" y="242" font-size="14" font-weight="700" fill="#6ee7b7">秒级 subtitle-only 通道</text>
+   <text x="42" y="264" font-size="12" fill="#94a3b8">AI/CC 字幕直出 · 可选 Whisper 兜底</text>
+   <rect x="26" y="294" width="308" height="54" rx="10" fill="#064e3b" stroke="#34d399"/>
+   <text x="180" y="326" font-size="15" font-weight="800" fill="#a7f3d0" text-anchor="middle">✓ 194 Tests Passed (0.70s)</text>
+  </g>
+</svg>

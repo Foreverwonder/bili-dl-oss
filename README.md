@@ -1,13 +1,21 @@
+<p align="center">
+  <img src="docs/banner.svg" width="100%" alt="bili-dl-oss banner"/>
+</p>
+
 # bili-dl-oss（开源版 / Open-Source Edition）
 
 > **专为 AI Agent 与命令行工作流打造的 B 站视频、AI/CC 字幕与弹幕下载 CLI（净室 Python 实现，194 例离线测试全绿）**
 >
 > *Clean-room Python 3.12+ Bilibili downloader CLI & AI Agent Skill featuring `--json` machine-readable contracts, seconds-fast `subtitle-only` (AI/CC → SRT + timestamped transcript), `--audio-only` extraction for Whisper pipelines, HTTP/2 16-way Range downloads, zero-dependency protobuf danmaku decoding, and 194 passing offline tests.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.12%2B-green.svg)](pyproject.toml)
-[![Tests](https://img.shields.io/badge/pytest-194%20passed-brightgreen.svg)](tests/)
-[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg)](SKILL.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-green.svg?style=flat-square)](pyproject.toml)
+[![Tests](https://img.shields.io/badge/pytest-194%20passed-brightgreen.svg?style=flat-square)](tests/)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg?style=flat-square)](SKILL.md)
+
+<p align="center">
+  <img src="docs/preview.svg" width="100%" alt="bili-dl-oss CLI preview"/>
+</p>
 
 本仓库是脱敏整理后的**开源版（Open-Source Edition）**，参照 [lanyeeee/bilibili-video-downloader](https://github.com/lanyeeee/bilibili-video-downloader)（Tauri + Rust GUI）的公开行为做净室复刻：全部 Python 代码从零编写，未拷贝原项目源码。
 
